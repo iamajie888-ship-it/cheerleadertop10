@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 啦啦隊三階段瑞士輪 - 超精準Top10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏆 三階段瑞士輪 2選1 🏅</h1>
+        <p>39→20→10，11輪最精準！找出你的韓啦真目前十名</p>
+        
+        <div id="progress">
+            <div>第 <span id="round-num">1</span> 輪 | 剩 <span id="matches-left">19</span> 場</div>
+            <div id="stage-title" style="display: none;"></div>
+        </div>
+        
+        <div id="game-area">
+            <div id="match-display">
+                <!-- 比賽顯示區 -->
+            </div>
+        </div>
+        
+        <div id="results" style="display: none;">
+            <h2>🏆 最終Top10</h2>
+            <div id="top10-final"></div>
+            <h3>🥇 前三強</h3>
+            <div id="top3"></div>
+        </div>
+        
+        <button id="restart" onclick="restart()" style="display: none;">🔄 重新比賽</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
